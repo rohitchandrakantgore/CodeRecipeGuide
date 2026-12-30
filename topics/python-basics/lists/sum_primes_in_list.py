@@ -1,4 +1,4 @@
-from MarvellousNum import chkPrime
+from prime_utils import chkPrime
 
 def add(numbers):
     addition = 0
